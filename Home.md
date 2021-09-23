@@ -20,4 +20,19 @@ Current state:
   * TODO: Detect checkmate, stalemate, 50-move-rule draw, and threefold-repetition draw.
 
 Unanswered questions:
-* FEN 
+* Should we be able to review a 'game' (one of the games in the collection), or is it sufficient to return the PGN of the games instead so they can be seen in another app / website (lichess, chess.com)?
+  * Of course it'd be easier if we just returned the string.  Let's do that.
+* What should we include in the PGN game header?  We shouldn't leave it blank; there's information we'd like to pass along:
+  * Length of plaintext message
+  * Encoding scheme
+    * We might want a different dictionary (possible characters in the source) that we use in encoding:
+      * Hex (letters, numbers, and 2 punctuation marks)
+      * Text (alphanumeric, punctuation, spaces, new lines; anything that can be typed on a keyboard)
+      * ASCII characters
+      * Unicode
+      * Binary data (include the original filename in the PGN)
+  * Encoding version (maybe)
+  * Date encoded (do we need this?  we might not care...)
+  * ~Encryption key (if we want to turn this into an Encryption algorithm, we can include the key.)~
+    * Nope, wouldn't work; we shouldn't send the key with the encrypted text.  The key should be sent separately.
+    * Let's not do encryption.  This is purely encoding.
