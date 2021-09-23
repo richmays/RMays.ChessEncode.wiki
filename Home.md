@@ -5,7 +5,7 @@ This is Rich's project to encode text and binary files into a collection of ches
 MVP for text encoding:
 
 * UI for user to enter plaintext and to submit.
-* * Text box is sufficient; the character limit should be as high as possible.
+  * Text box is sufficient; the character limit should be as high as possible.
 * UI for displaying the resulting games.
 * * Text box is probably good enough, OR write to a file (user can decide).
 * * Backend:
