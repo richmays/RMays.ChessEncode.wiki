@@ -4,11 +4,11 @@ This is Rich's project to encode text and binary files into a collection of ches
 
 MVP for text encoding:
 
-UI for user to enter plaintext and to submit.
-  Text box is sufficient; the character limit should be as high as possible.
-UI for displaying the resulting games.
-  Text box is probably good enough, OR write to a file (user can decide).
-  Backend:
-    Convert text into a decimal (of arbitrarily-high precision).
-    Convert a decimal (of arbitrarily-high precision) into a chess game.
-      Create a chess engine that can play chess.  Given a game state (FEN string that includes the board state, current turn, en passant target squares, castling rights), it should return a discrete list of possible moves.  Using these moves, the decimal can be turned into a collection of games.
+* UI for user to enter plaintext and to submit.
+** Text box is sufficient; the character limit should be as high as possible.
+* UI for displaying the resulting games.
+** Text box is probably good enough, OR write to a file (user can decide).
+** Backend:
+*** Convert text into a decimal (of arbitrarily-high precision).
+*** Convert a decimal (of arbitrarily-high precision) into a chess game.
+**** Create a chess engine that can play chess.  Given a game state (FEN string that includes the board state, current turn, en passant target squares, castling rights), it should return a discrete list of possible moves.  Using these moves, the decimal can be turned into a collection of games.
