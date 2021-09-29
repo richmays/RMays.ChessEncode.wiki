@@ -8,6 +8,7 @@ MVP for text encoding:
   * Text box is sufficient; the character limit should be as high as possible.
 * UI for displaying the resulting games.
   * Text box is probably good enough, OR write to a file (user can decide).
+  * Output should be in PGN notation and should include more than just the list of moves (eg. plaintext length, encoding scheme?)
   * Backend:
     * Convert text into a decimal (of arbitrarily-high precision).
     * Convert a decimal (of arbitrarily-high precision) into a chess game.
